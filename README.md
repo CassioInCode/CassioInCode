@@ -1,17 +1,19 @@
 # Cássio Andrade
 
-**Mechanical Engineering | Operational Planning | Data & Technology**
+**Engineering | Law | Information Technology | Business Solutions**
 
-Engenheiro mecânico e especialista em planejamento operacional, com experiência em operações ferroviárias, análise de desempenho, simulação, sistemas de controle e melhoria de processos.
+Engenheiro mecânico, especialista em planejamento operacional e graduando em Direito, com formação complementar em engenharia de dados, análise de sistemas, engenharia de segurança do trabalho, processos de produção e engenharia ferroviária.
 
-Integro engenharia, dados e tecnologia para analisar problemas complexos, apoiar decisões e desenvolver soluções aplicáveis a operações e negócios.
+Minha atuação integra engenharia, Direito e tecnologia para solucionar problemas empresariais, melhorar processos, apoiar decisões e promover conformidade técnica e normativa.
 
-## Áreas de atuação
+## Áreas de atuação e interesse
 
-- Engenharia e planejamento operacional
-- Análise de dados, indicadores e desempenho
-- Sistemas ferroviários, simulação e automação
-- Gestão de processos e soluções empresariais
+| Área | Competências e interesses |
+| --- | --- |
+| **Engenharia** | Engenharia mecânica, planejamento, gestão de processos, segurança do trabalho, inspeções, perícias técnicas e sistemas ferroviários |
+| **Direito** | Formação jurídica em andamento; interesse em Direito Empresarial, Tributário, Trabalhista, contratos, regulação, compliance e fusões e aquisições (M&A) |
+| **Tecnologia da Informação** | Engenharia de dados, análise de sistemas, desenvolvimento de aplicações, automação, inteligência artificial e soluções CRM |
+| **Gestão empresarial** | Planejamento estratégico e operacional, indicadores de desempenho, gestão de projetos e conformidade técnica e normativa |
 
 ## Tecnologia e desenvolvimento
 
@@ -22,6 +24,7 @@ Integro engenharia, dados e tecnologia para analisar problemas complexos, apoiar
 | Sistemas | Análise de sistemas, requisitos e integração de tecnologias |
 | CRM | Salesforce — formação em andamento |
 | Desenvolvimento web | Git, GitHub e projetos de sites institucionais |
+| Inteligência artificial | Aplicação de IA ao desenvolvimento de soluções, análise de informações e automação de processos |
 
 ## Portfólio de projetos
 
@@ -31,18 +34,9 @@ Integro engenharia, dados e tecnologia para analisar problemas complexos, apoiar
 | --- | --- |
 | **Minha Agenda** | Organização de compromissos e rotinas pessoais e profissionais |
 | **Inspector Evolution** | Inspeções industriais, checklists, evidências, não conformidades e relatórios técnicos |
-| **ConformIA** | Apoio digital à conformidade empresarial; projeto também apresentado ao Sebrae Supernova |
+| **ConformIA** | Apoio digital à conformidade empresarial, integrando tecnologia, engenharia e requisitos normativos; projeto também apresentado ao Sebrae Supernova |
 
 Apresentações e imagens dos aplicativos: [portfólio profissional](https://cassio-andrade-portfolio.cassiocandrade-ca.chatgpt.site). Os códigos-fonte individuais ainda não estão publicados neste perfil.
-
-### Educação tecnológica e ferroviária
-
-| Projeto | Situação |
-| --- | --- |
-| [Conhecendo a Ferrovia](https://rota-ferroviaria-cursos.cassiocandrade-ca.chatgpt.site/) | Formação técnica digital da Rota Ferroviária Cursos; [curso na Hotmart](https://cassiocandrade-ca.hotmart.host/conhecendo-a-ferrovia-formacao-completa-cb0269ec-3ef6-4acd-8d36-8be5bf7a2bdb) |
-| **Práticas Operacionais Ferroviárias** | Em preparação para publicação |
-| **Segurança Ferroviária em Terminais** | Em preparação para publicação |
-| **Sistema de Freios** | Em preparação para publicação |
 
 ### Desenvolvimento web
 
@@ -52,17 +46,25 @@ Apresentações e imagens dos aplicativos: [portfólio profissional](https://cas
 | [Portfólio profissional](https://github.com/CassioInCode/PortifolioPessoal) | Apresentação da trajetória e das competências profissionais |
 | [Sheila Andrade Podologista](https://github.com/CassioInCode/Sheila-Andrade-Podologista) | Projeto de site institucional para prestação de serviços |
 
-### Engenharia aplicada
+### Educação e produção técnica
 
-Experiência em estudos de capacidade ferroviária, desempenho operacional, simulação, eficiência energética e melhoria de processos. Informações técnicas de terceiros e dados empresariais confidenciais não são disponibilizados neste perfil.
+- [Conhecendo a Ferrovia](https://rota-ferroviaria-cursos.cassiocandrade-ca.chatgpt.site/) — formação técnica digital da Rota Ferroviária Cursos, [publicada na Hotmart](https://cassiocandrade-ca.hotmart.host/conhecendo-a-ferrovia-formacao-completa-cb0269ec-3ef6-4acd-8d36-8be5bf7a2bdb).
+- Práticas Operacionais Ferroviárias, Segurança Ferroviária em Terminais e Sistema de Freios — cursos em preparação para publicação.
+- Estudos técnicos e acadêmicos na interface entre engenharia, legislação e atividade empresarial.
+
+## Engenharia, Direito e tecnologia aplicada
+
+- **Engenharia:** planejamento, eficiência operacional, segurança, avaliação de riscos, perícias e melhoria de processos industriais e ferroviários.
+- **Direito:** estudos de legislação empresarial, contratos, responsabilidade civil, relações de trabalho, tributação e conformidade regulatória, com interesse na interface técnico-jurídica das atividades econômicas.
+- **Tecnologia:** desenvolvimento de aplicações, análise de dados, automação de processos e soluções digitais para engenharia e gestão empresarial.
 
 ## Linhas de desenvolvimento
 
-Análise de dados ferroviários, ferramentas computacionais de engenharia, automação de processos empresariais e soluções CRM. Novos projetos serão documentados à medida que forem desenvolvidos, com dados sintéticos ou autorizados.
+Ferramentas computacionais de engenharia, inteligência artificial aplicada, LegalTech, automação de rotinas de conformidade, engenharia de dados, soluções CRM e análise de desempenho operacional. Os projetos serão documentados com dados sintéticos ou autorizados, respeitando a confidencialidade e a propriedade intelectual.
 
 ## About me
 
-Mechanical engineer and operational planning specialist with experience in railway operations, performance analysis, simulation and process improvement. My focus is on applying engineering, data and technology to real-world business challenges. Currently developing skills in software development, data engineering and Salesforce.
+Mechanical engineer, operational planning specialist and law student with additional education in data engineering and systems analysis. My professional interests connect engineering, law and information technology, with an emphasis on business solutions, compliance, process improvement, data analysis and automation. My railway background complements this multidisciplinary approach.
 
 ---
 
