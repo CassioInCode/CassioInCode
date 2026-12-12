@@ -1,12 +1,44 @@
-- 👋 Hi, I’m @CassioInCode
-- 👀 I’m interested in C/C++ programming and java for embedded systems aimed at autonomous vehicles, semi autonomous, simulators and Cyber security.
-- 🌱 I’m currently learning programming in C/C++, java and Phyton.
-- 💞️ I’m looking to collaborate on large, medium and small projects of embedded systems in the area of transport and mobility.
-- 📫 How to reach me, by email cassiocandrade.ca@gmail.com, my profile Linkedin https:///www.linkedin.com/in/c%C3%A1ssio-Andrade-Cristiano/
-- 😄 Pronouns: Andrade Cristiano, Cássio.
-- ⚡ Fun fact: Second Gallop personality test I am, analytic, focused, insigths, scholar and responsible.
+# Cássio Andrade
 
-<!---
-CassioInCode/CassioInCode is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Mechanical Engineering | Operational Planning | Data & Technology**
+
+Engenheiro mecânico e especialista em planejamento operacional, com experiência em operações ferroviárias, análise de desempenho, simulação, sistemas de controle e melhoria de processos.
+
+Integro engenharia, dados e tecnologia para analisar problemas complexos, apoiar decisões e desenvolver soluções aplicáveis a operações e negócios.
+
+## Áreas de atuação
+
+- Engenharia e planejamento operacional
+- Análise de dados, indicadores e desempenho
+- Sistemas ferroviários, simulação e automação
+- Gestão de processos e soluções empresariais
+
+## Tecnologia e desenvolvimento
+
+| Área | Conhecimentos e estudos |
+| --- | --- |
+| Programação | Python, C/C++ e Java — fundamentos e estudos |
+| Dados | Engenharia de dados, análise de indicadores e SQL em desenvolvimento |
+| Sistemas | Análise de sistemas, requisitos e integração de tecnologias |
+| CRM | Salesforce — formação em andamento |
+| Desenvolvimento web | Git, GitHub e projetos de sites institucionais |
+
+## Projetos publicados
+
+| Projeto | Descrição |
+| --- | --- |
+| [Evolution Engenharia Mecânica](https://github.com/CassioInCode/Evolution-Engenharia-Mecanica) | Site institucional de serviços de engenharia e conformidade técnica |
+| [Portfólio profissional](https://github.com/CassioInCode/PortifolioPessoal) | Apresentação da trajetória e das competências profissionais |
+| [Sheila Andrade Podologista](https://github.com/CassioInCode/Sheila-Andrade-Podologista) | Projeto de site institucional para prestação de serviços |
+
+## Linhas de desenvolvimento
+
+Análise de dados ferroviários, ferramentas computacionais de engenharia, automação de processos empresariais e soluções CRM. Novos projetos serão documentados à medida que forem desenvolvidos, com dados sintéticos ou autorizados.
+
+## About me
+
+Mechanical engineer and operational planning specialist with experience in railway operations, performance analysis, simulation and process improvement. My focus is on applying engineering, data and technology to real-world business challenges. Currently developing skills in software development, data engineering and Salesforce.
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/c%C3%A1ssio-andrade-cristiano/) · [Portfólio profissional](https://cassio-andrade-portfolio.cassiocandrade-ca.chatgpt.site) · [Contato](mailto:cassiocandrade.ca@gmail.com)
